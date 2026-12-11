@@ -1,30 +1,32 @@
 import "./AreasAtuacao.css";
 
 function AreasAtuacao() {
+  const base = import.meta.env.BASE_URL;
+
   const areas = [
     {
       titulo: "Açougue & Carnes",
       descricao:
         "Gestão de rendimento de carcaça, controle de quebras, negociação direta com frigoríficos e padronização do balcão.",
-      imagem: "/images/acougue.jpg",
+      imagem: `${base}images/acougue.jpg`,
     },
     {
       titulo: "Frios & Laticínios",
       descricao:
         "Controle rigoroso da cadeia de frio e validade curta (shelf-life), além de parcerias com cooperativas regionais.",
-      imagem: "/images/frios.jpg",
+      imagem: `${base}images/frios.jpg`,
     },
     {
       titulo: "Hortifrúti",
       descricao:
         "Cotações diretas na fonte produtora e CEASA, frescor visual impecável e redução de perdas pós-colheita.",
-      imagem: "/images/hortifruti.jpg",
+      imagem: `${base}images/hortifruti.jpg`,
     },
     {
       titulo: "Adegas & Bebidas",
       descricao:
         "Curadoria de rótulos de alta margem, aumento do ticket médio e escala agressiva com grandes engarrafadoras.",
-      imagem: "/images/adega.jpg",
+      imagem: `${base}images/adega.jpg`,
     },
   ];
 
